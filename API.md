@@ -9,7 +9,7 @@ Turn the smartplug device on. Requires additional parameter `ip`.
 
 Turn the smartplug device off. Requires additional parameter `ip`.
 
-**checkStatus** (POST and GET)
+**checkStatus** (POST or GET)
 
 Check the status of smartplug. Requires additional parameter `ip`.
 
