@@ -48,8 +48,9 @@ curl -s -H "Content-Type: application/json" -H "X-Api-Key: YOUR_API_KEY" -X POST
 
 ```
 curl -s -H "Content-Type: application/json" -H "X-Api-Key: YOUR_API_KEY" -X POST -d '{ "command":"disableAutomaticShutdown" }' http://YOUR_OCTOPRINT_SERVER/api/plugin/tplinksmartplug
-`
+```
 
 ```
 curl -s -H "Content-Type: application/json" -H "X-Api-Key: YOUR_API_KEY" -X POST -d '{ "command":"abortAutomaticShutdown" }' http://YOUR_OCTOPRINT_SERVER/api/plugin/tplinksmartplug
 ```
+
